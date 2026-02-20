@@ -216,24 +216,61 @@
 > > | Ollama | Llama 3.1, Mixtral | On-premise deployment |
 > >
 > > ---
-> >
-> > ## 👤 Author
-> >
-> > <img src="https://avatars.githubusercontent.com/u/virbahu" width="80" align="left" style="margin-right:15px; border-radius:50%"/>
 
-**Virbahu Jain** — Founder & CEO, [Quantisage](https://quantisage.com)
 
-> *Building the AI Operating System for Scope 3 emissions management and supply chain decarbonization.*
+## 🏢 About Quantisage
+
+> **"Where Growth Meets Compliance"**
 >
-> <br clear="left"/>
+> **Quantisage** is building an AI-powered platform to provide customers with the world's leading technology and sustainable compliance Supply Chain solutions — while promoting the well-being and development of our associates and partners.
+>
+> Quantisage is focused on delivering **enterprise-grade technology and compliance solutions** to regulated and performance-driven Sustainable Supply Chain industries who care about **ESG and Clean Tech**.
+>
+> ### Why Choose Quantisage?
+>
+> Quantisage is built on experience — our consultants average over **20 years of hands-on expertise** across mission-critical functions. We act as a true extension of your team, committed to helping you extract the maximum value from your software investments.
+>
+> With deep-domain knowledge in **Healthcare, Life Sciences, Financial Services, Manufacturing, Energy, Private Equity, Robotics, Semiconductor, Chemicals, Food & Beverages, and the Public Sector**, we bring insight, agility, and execution discipline to every engagement.
+>
+> - ✅ AI-powered Supply Chain Solutions — guaranteed **15–30% operational efficiency gains** in 12–16 weeks
+> - - ✅ AI-powered Compliance Solutions for Manufacturing & Supply Chain industries
+>   - - ✅ **Award-winning** consulting company — even competitors and Big 4's use our expertise
+>     - - ✅ Serving commercial, schools, and government markets throughout the United States
+>      
+>       - **Empower your teams. Maximize ROI.**
+>      
+>       - 📧 **[info@quantisage.com](mailto:info@quantisage.com)** | 🌐 [quantisage.com](https://quantisage.com)
+>      
+>       - ---
+>
+> ## 👤 Author
+>
+> <img src="https://avatars.githubusercontent.com/u/virbahu" width="80" align="left" style="margin-right:15px; border-radius:50%"/>
+
+**Virbahu (Vir) Jain** — Founder & CEO, [Quantisage](https://quantisage.com)
+
+*My Name is Vir — I architect supply chain revolutions, compliance breakthroughs, and ERP evolutions for global titans ($300M–$100B+).*
+
+<br clear="left"/>
 
 | | |
 |---|---|
 | 🎓 **Education** | MBA, Kellogg School of Management, Northwestern University |
-| 🏭 **Experience** | 20+ years across manufacturing, life sciences, energy & public sector |
-| 🌍 **Scope** | Supply chain operations on five continents |
-| 📝 **Research** | Peer-reviewed publications on AI in sustainable supply chains |
-| 🔬 **Patents** | IoT and AI solutions for manufacturing and logistics |
+| 🏢 **Previous Roles** | ex-Accenture, GE, IBM, Oracle, Hitachi Consulting |
+| 🏭 **Experience** | 25+ years IT in key management, technology & consulting positions |
+| 🌍 **Industries** | Manufacturing, Logistics, Private Equity, Financial Services, Media, Telecom, Healthcare, Life Sciences, Public Sector |
+| 🔬 **Focus** | SaaS, IT Strategy, Compliance, Digital Transformation |
+| 🤝 **Advisor** | Technology assessments, digital roadmaps, software selection, business process & system design |
+
+### About Vir
+
+Vir is a dynamic Business Transformation Leader with over **20 years of global experience** in Supply Chain Management, Growth, and Technology Strategy. He has led large-scale digital transformations and automation initiatives for organizations with revenues ranging from **$300 million to over $100 billion** across the U.S. and international markets.
+
+At Quantisage, Vir pioneers AI solutions that turn operational chaos into competitive advantage — delivering **40–60% efficiency gains** and **85%+ decision accuracy** for clients worldwide. His expertise spans **AI-powered applications, IoT, blockchain, and Cloud platforms**, making him a trusted advisor in technology-led innovation.
+
+As an entrepreneur and investor, Vir is passionate about pioneering disruptive solutions. He blends strong analytical thinking with hands-on leadership to align diverse teams and deliver measurable outcomes. He has shaped multiple innovative ideas into commercial digital products and launched/scaled multiple customer-centric businesses — with a **digital-first mindset** to transform business models and deliver exceptional value.
+
+📧 **[vir@quantisage.com](mailto:vir@quantisage.com)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin)](https://linkedin.com/in/virbahu)
 [![GitHub](https://img.shields.io/badge/GitHub-virbahu-181717?logo=github)](https://github.com/virbahu)
@@ -250,9 +287,10 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-![Quantisage](https://img.shields.io/badge/Quantisage-Open%20Source%20Initiative-00C853?style=for-the-badge)
-![Supply Chain](https://img.shields.io/badge/AI-Supply%20Chain-blue?style=for-the-badge)
-![Climate](https://img.shields.io/badge/Climate-Tech-green?style=for-the-badge)
+[![Quantisage](https://img.shields.io/badge/Quantisage-Open%20Source%20Initiative-00C853?style=for-the-badge)](https://quantisage.com)
+[![Supply Chain](https://img.shields.io/badge/AI-Supply%20Chain-blue?style=for-the-badge)](#)
+[![Climate](https://img.shields.io/badge/Climate-Tech-green?style=for-the-badge)](#)
 
-<sub>Part of the <strong>Quantisage Open Source Initiative</strong> | AI × Supply Chain × Climate</sub>
+*Part of the Quantisage Open Source Initiative | AI × Supply Chain × Climate*
+
 </div>
